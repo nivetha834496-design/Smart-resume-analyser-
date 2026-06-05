@@ -1,4 +1,4 @@
-# Smart Resume Analyzer
+# Nexora - Smart Resume Analyzer
 
 # Project Overview
 

@@ -1,12 +1,12 @@
-#Smart Resume Analyzer
+# Smart Resume Analyzer
 
-#Project Overview
+# Project Overview
 
          Smart Resume Analyzer is a web-based application designed to help job seekers improve their resumes and increase their chances of getting selected. The system analyzes resumes, compares them with job descriptions, identifies missing skills, and provides personalized suggestions for improvement.
 The project is being developed using Python Flask as the backend framework and MySQL as the database management system.
 Current Development Phase
 
-#Completed Features
+# Completed Features
 
    User Registration Page
    User Login Page
@@ -17,7 +17,7 @@ Current Development Phase
    Navigation between Login and       Registration Pages
    Basic Resume Parsing Functionality
 
-#In Progress
+# In Progress
 
   MySQL Database Integration
   Resume Analysis Engine
@@ -25,29 +25,29 @@ Current Development Phase
   User Data Storage
   ATS Score Calculation
 
-#Technologies Used
+# Technologies Used
 
-#Frontend
+# Frontend
 
   HTML5
   CSS3
   JavaScript
 
-#Backend
+# Backend
 
   Python
   Flask
 
-#Database
+# Database
 
    MySQL
 
-#Version Control
+# Version Control
 
   Git
   GitHub
 
-#Objectives
+# Objectives
 
   Analyze resumes automatically
   Identify missing skills and keywords
@@ -56,7 +56,7 @@ Current Development Phase
   Provide personalized resume improvement suggestions
   Help users increase job selection chances
 
-#Future Enhancements
+# Future Enhancements
 
     Advanced ATS Score Analysis
     AI-Based Resume Suggestions
@@ -67,11 +67,11 @@ Current Development Phase
     Data Visualization Charts
     Interview Preparation Suggestions
 
-#Author
+# Author
 
     Nivetha.S
  
-#Status
+# Status
 
      Development Phase: Resume Upload and Basic Analysis Module Completed | Database Integration and ATS Score System in Progress
 
